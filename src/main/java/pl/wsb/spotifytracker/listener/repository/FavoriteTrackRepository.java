@@ -10,4 +10,6 @@ public interface FavoriteTrackRepository extends JpaRepository<FavoriteTrack, Lo
     List<FavoriteTrack> findByTrack_Title(String title);
 
     List<FavoriteTrack> findByListener_DisplayHandle(String displayHandle);
+
+    List<FavoriteTrack> findByListener_DisplayHandleOrderByPlayCountDesc(String displayHandle);
 }
